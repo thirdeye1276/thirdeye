@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register & Subscribe</title>
+  <style>
+    body {
+      font-family: Arial;
+      background:#f7f7ff;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+    .box {
+      background:white;
+      padding:30px;
+      border-radius:12px;
+      width:300px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    }
+    input, select, button {
+      width:100%;
+      padding:10px;
+      margin-top:10px;
+    }
+    button {
+      background:#6a5acd;
+      color:white;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Subscribe</h2>
+
+  <input id="name" placeholder="Full Name">
+  <input id="email" placeholder="Email">
+
+  <select id="plan">
+    <option value="Monthly">Monthly Plan</option>
+    <option value="Yearly">Yearly Plan</option>
+  </select>
+
+  <!-- ✅ FIXED FUNCTION NAME -->
+  <button onclick="pay()">Proceed to Payment</button>
+</div>
+
+<script>
+function pay() {
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const plan = document.getElementById("plan").value;
+
+  if (!name || !email) {
+    alert("Please fill all details");
+    return;
+  }
+
+  localStorage.setItem(
+    "tempUser",
+    JSON.stringify({ name, email, plan })
+  );
+
+  // 🔴 Your Razorpay payment link
+  window.location.href = "https://rzp.io/rzp/b6rzdlB";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payment Successful</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Payment Successful 🎉</h1>
+    <p>Thank you for your subscription 💖</p>
+    <p>Your payment has been received successfully.</p>
+  </div>
+
+  <script>
+    // AUTO EMAIL NOTIFICATION
+    const email = "skybuyz1276@gmail.com"; // YOUR email
+    const subject = "New Subscription Payment 🎉";
+    const body =
+      "Hello,%0A%0A" +
+      "A customer has successfully taken a subscription plan.%0A%0A" +
+      "Plan: Monthly Subscription%0A" +
+      "Payment Status: Successful ✅%0A%0A" +
+      "Please check your payment dashboard for full details.%0A%0A" +
+      "Thank you.";
+
+    window.onload = function () {
+      window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+    };
+  </script>
+
+</body>
+</html>

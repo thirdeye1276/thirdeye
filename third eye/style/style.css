@@ -1,0 +1,282 @@
+
+
+.back
+	{
+	background-color:#eeeeee;
+	
+	}
+
+
+.bg
+	{
+	width:1200px; min-width:1200px;
+	
+	background-image:url(images/back.jpg);
+	background-position:top center;
+	background-repeat:repeat-y;
+	background-attachment: scroll;	
+	position:relative;
+	top:-10px;
+
+	
+	margin-left:auto;
+	margin-right:auto;
+
+
+	}
+
+  /*** Top Design Starts***/    
+.top
+    {
+	width:1200px; min-width:1200px;
+	height:270px;
+	
+	background-image:url(images/topbg.png);
+	background-position:center;
+	background-attachment: scroll;
+	background-repeat:no-repeat;
+	
+	position:relative;
+	top:-10px;
+	
+	margin-left:auto;
+	margin-right:auto;
+		
+	}	
+	
+.logo
+  {
+  height:250px;  
+  
+  width:1200px; min-width:1200px;
+
+  position:relative;
+  top:-20px;
+
+  margin-left:auto;
+  margin-right:auto;
+
+  
+  background-image:url(images/logo.gif);
+  background-position:center;
+  background-repeat:no-repeat;
+  
+
+  }
+  
+
+
+
+
+.slogan
+  {
+  height:70px;  
+  width:1200px; min-width:1000px;
+  position:relative;
+  top:180px;
+
+  margin-left:auto;
+  margin-right:auto;
+
+  
+  background-image:url(images/s1.gif);
+  background-position:center;
+  background-repeat:no-repeat;
+  }
+  
+
+  /*** Top Design Ends***/    
+
+	
+.maintain
+	{
+	
+	font-family:"Monotype Corsiva";
+	color: #Ffffff;
+	font-size:16px;
+	font-weight:bold;
+	float:right;
+	width:200px;
+
+	}
+	
+.lblock
+	{
+	
+	font-family:"Monotype Corsiva";
+	color: #Ffffff;
+	font-size:16px;
+	font-weight:bold;
+	float: left;
+	width:200px;
+
+	}
+		 	
+
+.chakra
+
+	{
+	width:1200px; min-width:1200px;
+	height: auto;
+	background-image:url(images/chakra.gif);
+	background-repeat:no-repeat;
+	background-attachment: scroll;
+	background-position: top center;
+
+	
+	}
+	
+
+   	
+.textblock
+	{
+	width:750px;
+	min-height:450px;
+	margin-left:auto;
+	margin-right:auto;
+	position:relative;
+	top:-10px;
+	left:0px;
+
+	}		
+
+
+  
+  /*** Top Menu Starts***/    
+ 
+  
+.tmenu
+  {
+  height:40px;
+  width:1200px; min-width:1200px;
+  position:relative;
+  top:10px;
+  left:25px;
+  margin-left:auto;
+  margin-right:auto;
+
+  z-index:100;
+  border: none;
+  }  
+
+  
+  
+  /* Top Menu */
+
+#menu {
+	width: 950px;
+	height: 40px;
+	margin: 0 auto;
+	padding: 1px 0;
+	z-index:120;
+}
+
+#menu ul {
+	height: 40px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#menu li {
+	float: left;
+	height: 40px;
+
+}
+
+#menu a {
+	float: left;
+	height: 40px;
+	padding: 6px 25px 0 10px;
+	text-decoration: none;
+	text-shadow:#333333;
+	font-size: 22px;
+	font-weight:600;
+	color: #3333DD;
+}
+
+#menu a:hover {
+	background: url(images/img04.png) repeat-x;
+	font-size: 24px;
+	font-weight:900;
+    font-style:italic;
+	color: #111155;
+}
+
+#menu .current_page_item a {
+	background: url(images/img05.png) repeat-x;
+	color: #333355;
+}
+
+/* Top Menu*/
+  
+ 
+ 
+ 
+ /*** Left Menu Starts***/    
+   
+  
+
+ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	}
+  	
+	
+#lmenu {
+	width: 180px;
+	margin:0px;
+	position: absolute;
+	top:270px;
+	left:0px;
+	font-family:'Monotype Corsiva';
+	font-size:20px; font-weight:600;
+	color: #FFFF66;
+
+  	height: 24px;
+	text-decoration: none;
+	}	
+	
+#titles a:link, #titles a:visited {
+  z-index:100;
+	color: #0033FF;
+	display: block;
+
+	}
+
+
+#titles a:hover {
+  z-index:100;
+	color: #FF0099;
+
+	}
+   
+
+
+
+/*text end*/
+  
+
+
+   /*** Text Block Ends***/   	   	
+   
+   
+   
+   
+.Question
+	{
+	font-family:"Times New Roman", Times, serif;
+	font-size:20px;
+	font-weight:bold;
+	font-style:italic;
+	color: #800000;
+	
+	}
+.Ans
+	{
+	font-family:"Times New Roman", Times, serif;
+	font-size:20px;
+	font-style: normal;
+	color: #0044aa;
+	}

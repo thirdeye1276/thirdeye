@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <style>
+    body { font-family: Arial; background:#f2f2f2; padding:20px; }
+    table { width:100%; border-collapse:collapse; background:white; }
+    th, td { padding:10px; border:1px solid #ddd; text-align:left; }
+    th { background:#6a5acd; color:white; }
+  </style>
+</head>
+<body>
+
+<h2>Subscribed Customers</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Plan</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody id="data"></tbody>
+</table>
+
+<script>
+const users = JSON.parse(localStorage.getItem("subscriptions")) || [];
+const table = document.getElementById("data");
+
+users.forEach(u => {
+  table.innerHTML += `
+    <tr>
+      <td>${u.name}</td>
+      <td>${u.email}</td>
+      <td>${u.plan}</td>
+      <td>${u.date}</td>
+    </tr>
+  `;
+});
+</script>
+
+</body>
+</html>
